@@ -46,3 +46,10 @@ if (layoutAttributes.representedElementCategory == UICollectionElementCategoryCe
 layoutAttributes.hidden
 //决定Item是否在当前情况下显示
 ```
+
+`-(UICollectionViewLayoutAttributes *)layoutAttributesForItemAtIndexPath:(NSIndexPath *)indexPath`
+```objc
+返回指定indexPath的item的布局信息。子类必须重载该方法,该方法只能为cell提供布局信息，不能为补充视图和装饰视图提供。
+UICollectionViewLayout详情参考：
+https://www.jianshu.com/p/52336aa9fc2b
+```
