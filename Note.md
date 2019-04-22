@@ -52,4 +52,5 @@ layoutAttributes.hidden
 返回指定indexPath的item的布局信息。子类必须重载该方法,该方法只能为cell提供布局信息，不能为补充视图和装饰视图提供。
 UICollectionViewLayout详情参考：
 https://www.jianshu.com/p/52336aa9fc2b
+https://blog.csdn.net/qq_30513483/article/details/51611653
 ```
