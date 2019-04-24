@@ -179,3 +179,10 @@ UIViewAnimationOptionTransitionFlipFromBottom：从底部翻转效果。
 collectionView能够直接使用自定义layout来布局. 当collectionView需要布局时(初次显示/resize), 会要求layout对象提供布局信息. 也可以通过调用invalidateLayout方法来显示地通知collectionView更新布局. 该方法会使collectionView丢弃现有的布局信息并让layout对象产生信息的布局信息提供给collectionView
 
 注意:不要把layout的invalidateLayout方法和collectionView的reloadData方法弄混淆了. 调用invalidateLayout方法时, collectionView中的cell和view都不变, 变的是布局信息, 因为layout对象会重新计算一次所有item的layout attribute. 调用reloadData方法, 是因为DataSource中的数据有变化, collectionView的布局信息不会变
+
+[iOS Collection View 编程指导(一)-Collection View基础](https://www.jianshu.com/p/dd265d430a93)
+[iOS Collection View 编程指导(二)-DataSource和Delegate的设计](https://www.jianshu.com/p/266cbe3264a6)
+[iOS Collection View 编程指导(三)-如何使用Flow Layout](https://www.jianshu.com/p/3d6a45d8c39c)
+[iOS Collection View 编程指导(四)-添加手势](https://www.jianshu.com/p/7dbafd4a592d)
+[iOS Collection View 编程指导(五)-创建自定义Layout](https://www.jianshu.com/p/9da26c82dcd3)
+[iOS Collection View 编程指导(六)-一个自定义布局的列子](https://www.jianshu.com/p/18e9a656b4b3)
