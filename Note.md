@@ -132,20 +132,20 @@ CGRect CGRectInset(CGRect rect, CGFloat dx, CGFloat dy)
 获取一个UIView的快照
 ```objc
 
-    //这个方法制作了一个UIView的副本，如果我们希望视图在执行动画之前保存现在的外观
-    [view snapshotViewAfterScreenUpdates:NO];
+//这个方法制作了一个UIView的副本，如果我们希望视图在执行动画之前保存现在的外观
+[view snapshotViewAfterScreenUpdates:NO];
 
-    //开启位图上下文
-    UIGraphicsBeginImageContextWithOptions(size, self.opaque, 0);
-    //获取当前位图
-    CGContextRef ctx = UIGraphicsGetCurrentContext();
-    //将视图渲染到位图上
-    [view.layer renderInContext:ctx];
-    //获取当前图片
-    UIImage *currentImage = UIGraphicsGetImageFromCurrentImageContext();
-    //结束位图编辑
-    UIGraphicsEndImageContext();
+//开启位图上下文
+UIGraphicsBeginImageContextWithOptions(size, self.opaque, 0);
+//获取当前位图
+CGContextRef ctx = UIGraphicsGetCurrentContext();
+//将视图渲染到位图上
+[view.layer renderInContext:ctx];
+//获取当前图片
+UIImage *currentImage = UIGraphicsGetImageFromCurrentImageContext();
+//结束位图编辑
+UIGraphicsEndImageContext();
 
-    详情参考：https://www.jianshu.com/p/de257b5b5439
-            https://www.jianshu.com/p/4e22c6ac114d
+详情参考：https://www.jianshu.com/p/de257b5b5439
+        https://www.jianshu.com/p/4e22c6ac114d
 ```
