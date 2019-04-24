@@ -101,3 +101,30 @@ typedef NS_ENUM(NSInteger, UIGestureRecognizerState) {//手势识别器状态(�
     UIGestureRecognizerStateRecognized = UIGestureRecognizerStateEnded // 识别器接收触摸，并且识别为此手势。在下一轮run循环中，响应方法将会被调用，并且识别将会重置至UIGestureRecognizerStatePossible。
 };
 ```
+
+CADisplayLink
+
+```objc
+@property(nonatomic) NSInteger frameInterval
+  API_DEPRECATED("preferredFramesPerSecond", ios(3.1, 10.0), 
+                 watchos(2.0, 3.0), tvos(9.0, 10.0));
+
+@property(nonatomic) NSInteger preferredFramesPerSecond
+    API_AVAILABLE(ios(10.0), watchos(3.0), tvos(10.0));
+
+//这个属性说明了间隔多少帧调用一次回调。默认是0，即每帧都调用回调，换句话说，就是一秒回调60次。如果这个属性值设为2，那么就是每两帧回调 一次，也就是每秒回调30次。
+
+详情参考：https://www.jianshu.com/p/e8ce4c197ae2
+```
+
+CGRect方法介绍
+```objc
+//CGRectOffset对CGRect按照（dx,dy）进行平移
+CGRect CGRectOffset(CGRect rect, CGFloat dx, CGFloat dy)
+
+//CGRectInset对CGRect进行平移和缩放并返回一个CGRect类型的数据
+//首先将 rect 的坐标（origin）按照(dx,dy) 进行平移，然后将 rect 的大小（size） 宽度缩小2倍的 dx，高度缩小2倍的 dy
+CGRect CGRectInset(CGRect rect, CGFloat dx, CGFloat dy)
+
+详情参考：https://www.jianshu.com/p/b309d8c4a612
+```
