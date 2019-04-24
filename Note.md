@@ -145,7 +145,7 @@ CGRect CGRectInset(CGRect rect, CGFloat dx, CGFloat dy)
     UIImage *currentImage = UIGraphicsGetImageFromCurrentImageContext();
     //结束位图编辑
     UIGraphicsEndImageContext();
-    return currentImage;
 
     详情参考：https://www.jianshu.com/p/de257b5b5439
+            https://www.jianshu.com/p/4e22c6ac114d
 ```
