@@ -83,3 +83,21 @@ UIGestureRecognizerDelegate
 详情参考：
 https://www.jianshu.com/p/4f83db7e3e31
 ```
+
+UIGestureRecognizerState
+
+```objc
+typedef NS_ENUM(NSInteger, UIGestureRecognizerState) {//手势识别器状态(由UIGestureRecognizer识别器接收识别), 枚举类型
+    UIGestureRecognizerStatePossible,   // 识别器还没有识别出它的手势(状态)(Possible)，但是可能计算触摸事件。这是默认状态
+     
+    UIGestureRecognizerStateBegan,      // 识别器已经接收识别为此手势(状态)的触摸(Began)。在下一轮run循环中，响应方法将会被调用。
+    UIGestureRecognizerStateChanged,    // 识别器已经接收到触摸，并且识别为手势改变(Changed)。在下一轮run循环中，响应方法将会被调用。
+    UIGestureRecognizerStateEnded,      // 识别器已经接收到触摸，并且识别为手势结束(Ended)。在下一轮run循环中，响应方法将会被调用并且识别器将会被重置到UIGestureRecognizerStatePossible状态。
+    UIGestureRecognizerStateCancelled,  // 识别器已经接收到触摸，这种触摸导致手势取消(Cancelled)。在下一轮run循环中，响应方法将会被调用。识别器将会被重置到UIGestureRecognizerStatePossible状态。
+     
+    UIGestureRecognizerStateFailed,     // 识别器已经接收到一个触摸序列，不能识别为手势(Failed)。响应方法将不会被调用，并且识别器将会重置到UIGestureRecognizerStatePossible。
+     
+    // 离散手势 - 手势识别器识别一个离散事件，但是不会报告改变（例如，一个轻击）不会过度到Began和Changed状态，并且不会失败(fail)或者被取消(cancell)
+    UIGestureRecognizerStateRecognized = UIGestureRecognizerStateEnded // 识别器接收触摸，并且识别为此手势。在下一轮run循环中，响应方法将会被调用，并且识别将会重置至UIGestureRecognizerStatePossible。
+};
+```
